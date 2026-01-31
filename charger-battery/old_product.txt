@@ -1,0 +1,370 @@
+<!-- New Arrivals - Track -->
+<section class="product_wapper">
+    <h3 style="text-align:center; margin:3px; padding:3px">Track - New Arrival</h3>
+    <div class="container">
+        <div class="row mt-30">
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/track-tk586-keyboard.php">
+                <div class="ntech_product home_page_item">
+                    <img  class="pic-1" src="/assets/image/track_tk586_keyboard.jpg" class="card-img-top" alt="...">
+                    
+                    <div class="box-content">
+                        <ul class="icon">
+                            <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Nexgen"  ><!-- <i class="fal fa-eye"></i> --></li>
+                        </ul>
+                        <p>View Product</p>
+                    </div>
+                </div>
+                </a>
+                <!-- <h5 class="card-title">TK 586 Mechanical Keyboard</h5> -->
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/mouse-tm-70-mouse.php">
+                <div class="ntech_product home_page_item">
+                    <img class="pic-1" src="/assets/image/track_tm70_mouse.jpg" class="card-img-top" alt="...">
+                    
+                    <div class="box-content">
+                        <ul class="icon">
+                            <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                        </ul>
+                        <p>View Product</p>
+                    </div>
+                </div>
+                </a>
+                <!-- <h5 class="card-title">Track TM-70 Mouse</h5> -->
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/mouse-tm-80-mouse.php">
+                <div class="ntech_product home_page_item">
+                    <img  class="pic-1" src="/assets/image/track_tm80_mouse.jpg" class="card-img-top" alt="...">
+                    
+                    <div class="box-content">
+                        <ul class="icon">
+                            <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                        </ul>
+                        <p>View Product</p>
+                    </div>
+                </div>
+                   
+                </a>
+                <!-- <h5 class="card-title">Track TM 80 Mouse</h5> -->
+                
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/mouse-tr-25-mouse.php">
+                    <div class="ntech_product home_page_item">
+                        <img  class="pic-1" src="/assets/image/track_tr25_mouse.jpg" class="card-img-top" alt="...">
+                        
+                        <div class="box-content">
+                            <ul class="icon">
+                                <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                            <p>View Product</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- <h5 class="card-title">Track TR 25 Mouse</h5> -->
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/track_knob_keyboard.php">
+                    <div class="ntech_product home_page_item">
+                        <img  class="pic-1" src="/assets/image/track_knob_keyboard.jpg" class="card-img-top" alt="...">
+                        
+                        <div class="box-content">
+                            <ul class="icon">
+                                <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                            <p>View Product</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- <h5 class="card-title">Customized Knob Keyboard</h5> -->
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/mouse-ergonomic.php">
+                    <div class="ntech_product home_page_item">
+                        <img class="pic-1" src="/assets/image/mouse_overview.jpg" class="card-img-top" alt="...">
+                        <div class="box-content">
+                            <ul class="icon">
+                                <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                            <p>View Product</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- <h5 class="card-title">Track Ergonomic Mouse</h5> -->
+            </div>
+        </div>
+    </div>
+</section>
+ 
+<!-- New Arrivals - Track -->
+<section class="product_wapper">
+    <h3 style="text-align:center; margin:3px; padding:3px">Track - New Arrival</h3>
+    <div class="container">
+        <div class="row mt-30">
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/track-tk586-keyboard.php">
+                <div class="ntech_product home_page_item">
+                    <img  class="pic-1" src="/assets/image/track_tk586_keyboard.jpg" class="card-img-top" alt="...">
+                    
+                    <div class="box-content">
+                        <ul class="icon">
+                            <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Nexgen"  ><!-- <i class="fal fa-eye"></i> --></li>
+                        </ul>
+                        <p>View Product</p>
+                    </div>
+                </div>
+                </a>
+                <!-- <h5 class="card-title">TK 586 Mechanical Keyboard</h5> -->
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/mouse-tm-70-mouse.php">
+                <div class="ntech_product home_page_item">
+                    <img class="pic-1" src="/assets/image/track_tm70_mouse.jpg" class="card-img-top" alt="...">
+                    
+                    <div class="box-content">
+                        <ul class="icon">
+                            <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                        </ul>
+                        <p>View Product</p>
+                    </div>
+                </div>
+                </a>
+                <!-- <h5 class="card-title">Track TM-70 Mouse</h5> -->
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/mouse-tm-80-mouse.php">
+                <div class="ntech_product home_page_item">
+                    <img  class="pic-1" src="/assets/image/track_tm80_mouse.jpg" class="card-img-top" alt="...">
+                    
+                    <div class="box-content">
+                        <ul class="icon">
+                            <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                        </ul>
+                        <p>View Product</p>
+                    </div>
+                </div>
+                   
+                </a>
+                <!-- <h5 class="card-title">Track TM 80 Mouse</h5> -->
+                
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/mouse-tr-25-mouse.php">
+                    <div class="ntech_product home_page_item">
+                        <img  class="pic-1" src="/assets/image/track_tr25_mouse.jpg" class="card-img-top" alt="...">
+                        
+                        <div class="box-content">
+                            <ul class="icon">
+                                <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                            <p>View Product</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- <h5 class="card-title">Track TR 25 Mouse</h5> -->
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/track_knob_keyboard.php">
+                    <div class="ntech_product home_page_item">
+                        <img  class="pic-1" src="/assets/image/track_knob_keyboard.jpg" class="card-img-top" alt="...">
+                        
+                        <div class="box-content">
+                            <ul class="icon">
+                                <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                            <p>View Product</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- <h5 class="card-title">Customized Knob Keyboard</h5> -->
+            </div>
+            <div class="col-6 col-md-4 col-sm-6">
+                <a href="/track/mouse-ergonomic.php">
+                    <div class="ntech_product home_page_item">
+                        <img class="pic-1" src="/assets/image/mouse_overview.jpg" class="card-img-top" alt="...">
+                        <div class="box-content">
+                            <ul class="icon">
+                                <li><img  src="/assets/image/Track_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Track"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                            <p>View Product</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- <h5 class="card-title">Track Ergonomic Mouse</h5> -->
+            </div>
+        </div>
+    </div>
+</section>
+ 
+
+ 
+<div class="new-nexgen">
+    <h3 style="text-align:center; padding:4px">Nexgen - New Arrival</h3>
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+        
+            <div class="card" style="width: 24rem;">
+              
+                <div class="card-body">
+               
+                    <a href="nexgen/nexgen-extension-cord-white.php">
+               
+                        <div class="wrap ntech_product home_page_item pic-1">
+                    <img  class ="max-width:100%; height:100%" src="assets/image/nexgen_socket_usb.jpg" class="card-img-top max-width:100%; height:100%"  alt="..." >
+                    <h6 class="card-subtitle mb-2 text-body-secondary"></h6>
+                    
+
+                    <!-- <a href="#" class="card-link">Card link</a>
+                    <a href="#" class="card-link">Another link</a> -->
+                    <div class="box-content">
+                           <ul class="icon">
+                                <li><img  class ="max-width:100%; height:100%" src="assets/image/Nexgen_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Nexgen"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                              <p>View Product</p>
+                        </div>
+                    </div>
+                   
+                    </a>
+                     <h5 class="card-title">Nexgen Extension Cord</h5>
+                </div>
+               
+            </div>
+        </div>
+        <div class="col-md-4">
+        
+            <div class="card" style="width: 24rem;">
+              
+                <div class="card-body">
+               
+                      <a href="/nexgen/nexgen-extension-cord-white.php">
+               
+                        <div class="wrap ntech_product home_page_item pic-1">
+                    <img  class ="max-width:100%; height:100%" src="/assets/image/nexgen_socket.jpg" class="card-img-top max-width:100%; height:100%""  alt="..." >
+                    <h6 class="card-subtitle mb-2 text-body-secondary"></h6>
+                    
+
+                    <!-- <a href="#" class="card-link">Card link</a>
+                    <a href="#" class="card-link">Another link</a> -->
+                    <div class="box-content">
+                           <ul class="icon">
+                                <li><img  class ="max-width:100%; height:100%" src="/assets/image/Nexgen_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Nexgen"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                              <p>View Product</p>
+                        </div>
+                    </div>
+                   
+                    </a>
+                         <h5 class="card-title">Nexgen Extension Cord</h5>
+                </div>
+               
+            </div>
+        </div>
+        
+           <div class="col-md-4">
+        
+            <div class="card" style="width: 24rem;">
+              
+                <div class="card-body">
+               
+                      <a href="/nexgen/nexgen-ntech-laptop-charger.php">
+               
+                        <div class="wrap ntech_product home_page_item pic-1">
+                    <img  class ="object-fit:contain" src="/assets/image/laptop-charger.jpg" class="card-img-top max-width:100%; height:100%"  alt="..." >
+                    <h6 class="card-subtitle mb-2 text-body-secondary"></h6>
+                    
+
+                    <!-- <a href="#" class="card-link">Card link</a>
+                    <a href="#" class="card-link">Another link</a> -->
+                    <div class="box-content">
+                           <ul class="icon">
+                                <li><img  class ="max-width:100%; height:100%" src="/assets/image/Nexgen_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Nexgen"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                              <p>View Product</p>
+                        </div>
+                    </div>
+                   
+                    </a>
+                     <h5 class="card-title">Ntech Laptop Charger</h5>
+                </div>
+               
+            </div>
+        </div>
+           <div class="col-md-4">
+            <div class="card" style="width: 24rem;">
+                <div class="card-body">
+                    <a href="/nexgen/nexgen-boombox-bt-186-speaker.php">
+                         <div class="wrap ntech_product home_page_item pic-1">
+                        <img  class ="max-width:100%; height:100%" src="/assets/image/nexgen_bt186_speaker.jpg" class="card-img-top max-width:100%; height:100%""  alt="...">
+                    <h6 class="card-subtitle mb-2 text-body-secondary"></h6>
+                    <!-- <a href="/track/track_knob_keyboard.php"><h5 class="card-title">Boom Box Wireless BT 186</h5></a> -->
+                    <!-- <a href="#" class="card-link">Card link</a>
+                    <a href="#" class="card-link">Another link</a> -->
+                            <div class="box-content">
+                           <ul class="icon">
+                                <li><img  class ="max-width:100%; height:100%" src="/assets/image/Nexgen_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Nexgen"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                              <p>View Product</p>
+                        </div>
+                    </div>
+                   
+                    </a>
+                     <h5 class="card-title">Nexgen Boombox BT 186 Speaker</h5>
+                
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card" style="width: 24rem;">
+                <div class="card-body">
+                    <a href="/nexgen/nexgen-7in1-hub.php">
+                         <div class="wrap ntech_product home_page_item pic-1">
+                        <img  class ="max-width:100%; height:100%" src="/assets/image/nexgen_7in1.jpg" class="card-img-top max-width:100%; height:100%""  alt="...">
+                    <h6 class="card-subtitle mb-2 text-body-secondary"></h6>
+                    <!-- <a href="/track/track_knob_keyboard.php"><h5 class="card-title">Nexgen 7 in 1 Hub</h5></a> -->
+                    <!-- <a href="#" class="card-link">Card link</a>
+                    <a href="#" class="card-link">Another link</a> -->
+                            <div class="box-content">
+                           <ul class="icon">
+                                <li><img  class ="max-width:100%; height:100%" src="/assets/image/Nexgen_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Nexgen"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                              <p>View Product</p>
+                        </div>
+                    </div>
+                   
+                    </a>
+                     <h5 class="card-title">Nexgen 7 in 1 Hub</h5>
+                
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card" style="width: 24rem;">
+                <div class="card-body">
+                    <a href="/nexgen/nexgen-type-c-card-reader.php">
+                         <div class="wrap ntech_product home_page_item pic-1">
+                        <img  class ="max-width:100%; height:100%" src="./assets/image/nexgen_card_reader.jpg" class="card-img-top max-width:100%; height:100%""  alt="...">
+                    <h6 class="card-subtitle mb-2 text-body-secondary"></h6>
+                    <!-- <a href="/track/track_knob_keyboard.php"><h5 class="card-title">Card Reader with Type C</h5></a> -->
+                    <!-- <a href="#" class="card-link">Card link</a>
+                    <a href="#" class="card-link">Another link</a> -->
+                            <div class="box-content">
+                           <ul class="icon">
+                                <li><img  class ="max-width:100%; height:100%" src="./assets/image/Nexgen_Logo.png" style= " max-width:300px; max-height:30px;  " alt="Nexgen"  ><!-- <i class="fal fa-eye"></i> --></li>
+                            </ul>
+                              <p>View Product</p>
+                        </div>
+                    </div>
+                   
+                    </a>
+                <h5 class="card-title">Nexgen Type C Card Reader</h5>
+                
+                </div>
+            </div>
+        </div>
+    
+        </div>
+    </div>
+</div>

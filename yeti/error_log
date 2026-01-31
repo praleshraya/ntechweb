@@ -1,0 +1,36 @@
+[10-Feb-2022 11:57:45 America/Chicago] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 236
+[10-Feb-2022 11:57:45 America/Chicago] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 236
+[10-Feb-2022 11:57:45 America/Chicago] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 236
+[10-Feb-2022 12:00:42 America/Chicago] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 236
+[10-Feb-2022 12:00:42 America/Chicago] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 236
+[10-Feb-2022 12:00:42 America/Chicago] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 236
+[16-Feb-2022 00:18:32 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:18:32 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:18:32 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:18:32 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:18:32 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:18:32 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:18:33 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:18:33 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:18:33 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:18:33 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:18:33 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:18:33 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:23 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:23 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:23 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:23 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:23 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:23 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:24 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:24 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:24 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:24 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:24 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:24 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:25 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:25 America/Chicago] PHP Warning:  include(assets/include/header.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:25 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 1
+[16-Feb-2022 00:19:25 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:25 America/Chicago] PHP Warning:  include(assets/include/footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/yeti/index.php on line 114
+[16-Feb-2022 00:19:25 America/Chicago] PHP Warning:  include(): Failed opening 'assets/include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/yeti/index.php on line 114

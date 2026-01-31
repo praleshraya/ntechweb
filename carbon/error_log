@@ -1,0 +1,10 @@
+[10-Feb-2022 11:57:47 America/Chicago] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/carbon/index.php on line 236
+[10-Feb-2022 11:57:47 America/Chicago] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/carbon/index.php on line 236
+[10-Feb-2022 11:57:47 America/Chicago] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/carbon/index.php on line 236
+[10-Feb-2022 12:00:49 America/Chicago] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/carbon/index.php on line 236
+[10-Feb-2022 12:00:49 America/Chicago] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home1/ntech/public_html/carbon/index.php on line 236
+[10-Feb-2022 12:00:49 America/Chicago] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home1/ntech/public_html/carbon/index.php on line 236
+[12-Feb-2022 02:43:34 America/Chicago] PHP Parse error:  syntax error, unexpected '?', expecting end of file in /home1/ntech/public_html/assets/include/header.php on line 5
+[12-Feb-2022 02:43:36 America/Chicago] PHP Parse error:  syntax error, unexpected '?', expecting end of file in /home1/ntech/public_html/assets/include/header.php on line 5
+[12-Feb-2022 02:43:38 America/Chicago] PHP Parse error:  syntax error, unexpected '?', expecting end of file in /home1/ntech/public_html/assets/include/header.php on line 5
+[12-Feb-2022 02:43:40 America/Chicago] PHP Parse error:  syntax error, unexpected '?', expecting end of file in /home1/ntech/public_html/assets/include/header.php on line 5
